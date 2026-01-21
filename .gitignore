@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Environment variables (DON'T PUSH KEYS)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Index / generated data (optional - you can keep if small)
+index/*.png
+
+# OS files
+.DS_Store
